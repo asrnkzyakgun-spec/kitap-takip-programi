@@ -232,7 +232,8 @@ A ve B uygulamaları boş dizilerle başlatıldı. Aynı test girdileri aynı s�
 | 16 | 50 kayıt doluyken silme ve yeni kitap ekleme | Geçti |
 | 17 | İki sıralama biçimi ve kayıt numaralarının korunması | Geçti |
 
-A 10/10, B 17/17 testten geçti. 35 çalışma kaydının girdileri ve gerçek Java çıktıları [Test_Kayitlari.txt](sunum/test_kayitlari/Test_Kayitlari.txt) dosyasındadır (27 son sürüm testi ve 8 önce/sonra kaydı). Çıktı görselleri sunumun ek bölümündedir. Görseller gerçek Java çıktılarının düz metin görünümünü veya gerçek çıktı satırlarının görsel aktarımını içerir; IntelliJ ekran görüntüsü değildir.
+A 10/10, B 17/17 testten geçti. Test sonuçları yukarıdaki tablolarda; çıktı görselleri sunumda ve aşağıdaki bağlantılarda yer alır.
+
 
 ![A kitap ekleme ve listeleme](gorseller/ekran_goruntuleri/A/03_ekleme_liste.png)
 ![B kitap ekleme ve listeleme](gorseller/ekran_goruntuleri/B/03_ekleme_liste.png)
