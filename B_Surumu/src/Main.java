@@ -34,7 +34,7 @@ public class Main {
 
     public static void main(String[] args) {
         boolean acik = true;
-        while (acik) {
+        do {
             menuGoster();
             if (!giris.hasNextLine()) break;
             String secim = giris.nextLine().trim();
@@ -50,7 +50,7 @@ public class Main {
                 case "0": acik = false; break;
                 default: System.out.println("Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.");
             }
-        }
+        } while (acik);
         System.out.println("Kitap takip programi kapatildi. Iyi okumalar!");
         giris.close();
     }

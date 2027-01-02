@@ -1,0 +1,6958 @@
+KITAP OKUMA TAKIP PROGRAMI - TEST KAYITLARI
+
+Son sürüm: A 10/10, B 17/17. İlk 7 test yönergede zorunludur. Test 9: A için güncelleme ve listeleme, B için ayrıca istatistik.
+B geliştirme öncesi/sonrası kayıtları geçmiş sürümlere aittir.
+
+========================================================================
+A / 01_bos_liste
+GIRDI:
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 02_bos_alan
+GIRDI:
+1
+
+2
+1
+Deneme kitap
+
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Kitap adi bos birakilamaz. Kayit eklenmedi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Yazar bos birakilamaz. Kayit eklenmedi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 03_ekleme_liste
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 04_arama
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+3
+Kucuk Prens
+3
+Dune
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: --------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 42/112
+Durum: Okunuyor
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: Aradiginiz kitap bulunamadi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 05_gecersiz_menu
+GIRDI:
+9
+abc
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 06_kapasite
+GIRDI:
+1
+Kitap 1
+Yazar 1
+Roman
+100
+0
+1
+Kitap 2
+Yazar 2
+Roman
+100
+0
+1
+Kitap 3
+Yazar 3
+Roman
+100
+0
+1
+Kitap 4
+Yazar 4
+Roman
+100
+0
+1
+Kitap 5
+Yazar 5
+Roman
+100
+0
+1
+Kitap 6
+Yazar 6
+Roman
+100
+0
+1
+Kitap 7
+Yazar 7
+Roman
+100
+0
+1
+Kitap 8
+Yazar 8
+Roman
+100
+0
+1
+Kitap 9
+Yazar 9
+Roman
+100
+0
+1
+Kitap 10
+Yazar 10
+Roman
+100
+0
+1
+Kitap 11
+Yazar 11
+Roman
+100
+0
+1
+Kitap 12
+Yazar 12
+Roman
+100
+0
+1
+Kitap 13
+Yazar 13
+Roman
+100
+0
+1
+Kitap 14
+Yazar 14
+Roman
+100
+0
+1
+Kitap 15
+Yazar 15
+Roman
+100
+0
+1
+Kitap 16
+Yazar 16
+Roman
+100
+0
+1
+Kitap 17
+Yazar 17
+Roman
+100
+0
+1
+Kitap 18
+Yazar 18
+Roman
+100
+0
+1
+Kitap 19
+Yazar 19
+Roman
+100
+0
+1
+Kitap 20
+Yazar 20
+Roman
+100
+0
+1
+Kitap 21
+Yazar 21
+Roman
+100
+0
+1
+Kitap 22
+Yazar 22
+Roman
+100
+0
+1
+Kitap 23
+Yazar 23
+Roman
+100
+0
+1
+Kitap 24
+Yazar 24
+Roman
+100
+0
+1
+Kitap 25
+Yazar 25
+Roman
+100
+0
+1
+Kitap 26
+Yazar 26
+Roman
+100
+0
+1
+Kitap 27
+Yazar 27
+Roman
+100
+0
+1
+Kitap 28
+Yazar 28
+Roman
+100
+0
+1
+Kitap 29
+Yazar 29
+Roman
+100
+0
+1
+Kitap 30
+Yazar 30
+Roman
+100
+0
+1
+Kitap 31
+Yazar 31
+Roman
+100
+0
+1
+Kitap 32
+Yazar 32
+Roman
+100
+0
+1
+Kitap 33
+Yazar 33
+Roman
+100
+0
+1
+Kitap 34
+Yazar 34
+Roman
+100
+0
+1
+Kitap 35
+Yazar 35
+Roman
+100
+0
+1
+Kitap 36
+Yazar 36
+Roman
+100
+0
+1
+Kitap 37
+Yazar 37
+Roman
+100
+0
+1
+Kitap 38
+Yazar 38
+Roman
+100
+0
+1
+Kitap 39
+Yazar 39
+Roman
+100
+0
+1
+Kitap 40
+Yazar 40
+Roman
+100
+0
+1
+Kitap 41
+Yazar 41
+Roman
+100
+0
+1
+Kitap 42
+Yazar 42
+Roman
+100
+0
+1
+Kitap 43
+Yazar 43
+Roman
+100
+0
+1
+Kitap 44
+Yazar 44
+Roman
+100
+0
+1
+Kitap 45
+Yazar 45
+Roman
+100
+0
+1
+Kitap 46
+Yazar 46
+Roman
+100
+0
+1
+Kitap 47
+Yazar 47
+Roman
+100
+0
+1
+Kitap 48
+Yazar 48
+Roman
+100
+0
+1
+Kitap 49
+Yazar 49
+Roman
+100
+0
+1
+Kitap 50
+Yazar 50
+Roman
+100
+0
+1
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 1
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 2
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 3
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 4
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 4/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 5
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 5/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 6
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 6/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 7
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 7/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 8
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 8/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 9
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 9/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 10
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 10/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 11
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 11/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 12
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 12/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 13
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 13/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 14
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 14/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 15
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 15/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 16
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 16/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 17
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 17/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 18
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 18/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 19
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 19/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 20
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 20/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 21
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 21/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 22
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 22/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 23
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 23/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 24
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 24/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 25
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 25/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 26
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 26/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 27
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 27/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 28
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 28/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 29
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 29/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 30
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 30/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 31
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 31/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 32
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 32/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 33
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 33/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 34
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 34/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 35
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 35/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 36
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 36/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 37
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 37/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 38
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 38/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 39
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 39/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 40
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 40/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 41
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 41/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 42
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 42/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 43
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 43/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 44
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 44/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 45
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 45/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 46
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 46/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 47
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 47/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 48
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 48/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 49
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 49/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 50
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kapasite dolu! Yeni kitap eklenemez.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 07_menu_cikis
+GIRDI:
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 08_sayfa_girdisi
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+abc
+0
+-1
+112
+abc
+113
+-1
+42
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Lutfen bir tam sayi giriniz.
+Toplam sayfa sayisi (1-10000): Sayfa sayisi 1-10000 arasinda olmalidir.
+Toplam sayfa sayisi (1-10000): Sayfa sayisi 1-10000 arasinda olmalidir.
+Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Lutfen bir tam sayi giriniz.
+Okunan sayfa sayisi (0-112): Okunan sayfa sayisi gecersiz.
+Okunan sayfa sayisi (0-112): Okunan sayfa sayisi gecersiz.
+Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Deneme
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 09_guncelleme_liste
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+4
+1
+112
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Kucuk Prens (42/112)
+Guncellenecek kayit numarasi: Yeni okunan sayfa sayisi (0-112): Okuma ilerlemesi guncellendi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 112/112 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+A / 10_guncelleme_gecersiz
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+112
+42
+4
+abc
+4
+2
+4
+1
+999
+2
+0
+
+CIKTI:
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Deneme
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Gecersiz kayit numarasi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Bu numaraya ait kitap yok.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Yeni okunan sayfa sayisi (0-112): Gecersiz sayfa sayisi. Degisiklik yapilmadi.
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+           KITAP OKUMA TAKIP PROGRAMI
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 01_bos_liste
+GIRDI:
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 02_bos_alan
+GIRDI:
+1
+
+2
+1
+Deneme kitap
+
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Kitap adi bos birakilamaz. Kayit eklenmedi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Yazar bos birakilamaz. Kayit eklenmedi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 03_ekleme_liste
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 04_arama
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+3
+Kucuk Prens
+3
+Dune
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: --------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: Aradiginiz kitap bulunamadi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 05_gecersiz_menu
+GIRDI:
+9
+abc
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 06_kapasite
+GIRDI:
+1
+Kitap 1
+Yazar 1
+Roman
+100
+0
+1
+Kitap 2
+Yazar 2
+Roman
+100
+0
+1
+Kitap 3
+Yazar 3
+Roman
+100
+0
+1
+Kitap 4
+Yazar 4
+Roman
+100
+0
+1
+Kitap 5
+Yazar 5
+Roman
+100
+0
+1
+Kitap 6
+Yazar 6
+Roman
+100
+0
+1
+Kitap 7
+Yazar 7
+Roman
+100
+0
+1
+Kitap 8
+Yazar 8
+Roman
+100
+0
+1
+Kitap 9
+Yazar 9
+Roman
+100
+0
+1
+Kitap 10
+Yazar 10
+Roman
+100
+0
+1
+Kitap 11
+Yazar 11
+Roman
+100
+0
+1
+Kitap 12
+Yazar 12
+Roman
+100
+0
+1
+Kitap 13
+Yazar 13
+Roman
+100
+0
+1
+Kitap 14
+Yazar 14
+Roman
+100
+0
+1
+Kitap 15
+Yazar 15
+Roman
+100
+0
+1
+Kitap 16
+Yazar 16
+Roman
+100
+0
+1
+Kitap 17
+Yazar 17
+Roman
+100
+0
+1
+Kitap 18
+Yazar 18
+Roman
+100
+0
+1
+Kitap 19
+Yazar 19
+Roman
+100
+0
+1
+Kitap 20
+Yazar 20
+Roman
+100
+0
+1
+Kitap 21
+Yazar 21
+Roman
+100
+0
+1
+Kitap 22
+Yazar 22
+Roman
+100
+0
+1
+Kitap 23
+Yazar 23
+Roman
+100
+0
+1
+Kitap 24
+Yazar 24
+Roman
+100
+0
+1
+Kitap 25
+Yazar 25
+Roman
+100
+0
+1
+Kitap 26
+Yazar 26
+Roman
+100
+0
+1
+Kitap 27
+Yazar 27
+Roman
+100
+0
+1
+Kitap 28
+Yazar 28
+Roman
+100
+0
+1
+Kitap 29
+Yazar 29
+Roman
+100
+0
+1
+Kitap 30
+Yazar 30
+Roman
+100
+0
+1
+Kitap 31
+Yazar 31
+Roman
+100
+0
+1
+Kitap 32
+Yazar 32
+Roman
+100
+0
+1
+Kitap 33
+Yazar 33
+Roman
+100
+0
+1
+Kitap 34
+Yazar 34
+Roman
+100
+0
+1
+Kitap 35
+Yazar 35
+Roman
+100
+0
+1
+Kitap 36
+Yazar 36
+Roman
+100
+0
+1
+Kitap 37
+Yazar 37
+Roman
+100
+0
+1
+Kitap 38
+Yazar 38
+Roman
+100
+0
+1
+Kitap 39
+Yazar 39
+Roman
+100
+0
+1
+Kitap 40
+Yazar 40
+Roman
+100
+0
+1
+Kitap 41
+Yazar 41
+Roman
+100
+0
+1
+Kitap 42
+Yazar 42
+Roman
+100
+0
+1
+Kitap 43
+Yazar 43
+Roman
+100
+0
+1
+Kitap 44
+Yazar 44
+Roman
+100
+0
+1
+Kitap 45
+Yazar 45
+Roman
+100
+0
+1
+Kitap 46
+Yazar 46
+Roman
+100
+0
+1
+Kitap 47
+Yazar 47
+Roman
+100
+0
+1
+Kitap 48
+Yazar 48
+Roman
+100
+0
+1
+Kitap 49
+Yazar 49
+Roman
+100
+0
+1
+Kitap 50
+Yazar 50
+Roman
+100
+0
+1
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 2
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 3
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 4
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 4/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 5
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 5/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 6
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 6/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 7
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 7/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 8
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 8/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 9
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 9/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 10
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 10/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 11
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 11/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 12
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 12/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 13
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 13/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 14
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 14/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 15
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 15/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 16
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 16/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 17
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 17/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 18
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 18/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 19
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 19/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 20
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 20/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 21
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 21/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 22
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 22/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 23
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 23/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 24
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 24/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 25
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 25/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 26
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 26/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 27
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 27/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 28
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 28/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 29
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 29/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 30
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 30/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 31
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 31/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 32
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 32/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 33
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 33/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 34
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 34/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 35
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 35/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 36
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 36/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 37
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 37/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 38
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 38/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 39
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 39/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 40
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 40/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 41
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 41/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 42
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 42/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 43
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 43/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 44
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 44/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 45
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 45/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 46
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 46/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 47
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 47/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 48
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 48/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 49
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 49/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 50
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kapasite dolu! Yeni kitap eklenemez.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 07_menu_cikis
+GIRDI:
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP LISTESI ---
+Henuz herhangi bir kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 08_sayfa_girdisi
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+abc
+0
+-1
+112
+abc
+113
+-1
+42
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Lutfen bir tam sayi giriniz.
+Toplam sayfa sayisi (1-10000): Sayfa sayisi 1-10000 arasinda olmalidir.
+Toplam sayfa sayisi (1-10000): Sayfa sayisi 1-10000 arasinda olmalidir.
+Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Lutfen bir tam sayi giriniz.
+Okunan sayfa sayisi (0-112): Okunan sayfa sayisi gecersiz.
+Okunan sayfa sayisi (0-112): Okunan sayfa sayisi gecersiz.
+Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Deneme
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 09_guncelleme_istatistik
+GIRDI:
+1
+Kucuk Prens
+Antoine de Saint-Exupery
+Roman
+112
+42
+4
+1
+112
+5
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Kucuk Prens (42/112)
+Guncellenecek kayit numarasi: Yeni okunan sayfa sayisi (0-112): Okuma ilerlemesi guncellendi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ISTATISTIKLERI ---
+Toplam kitap: 1
+Okunacak: 0
+Okunuyor: 0
+Okundu: 1
+Toplam sayfa: 112
+Okunan sayfa: 112
+Kalan sayfa: 0
+Genel okuma ilerlemesi: %100
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine de Saint-Exupery
+Tur: Roman
+Okunan: 112/112 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B / 10_guncelleme_gecersiz
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+112
+42
+4
+abc
+4
+2
+4
+1
+999
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Deneme
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Gecersiz kayit numarasi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Bu numaraya ait kitap yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- OKUMA ILERLEMESI GUNCELLE ---
+1 - Deneme (42/112)
+Guncellenecek kayit numarasi: Yeni okunan sayfa sayisi (0-112): Gecersiz sayfa sayisi. Degisiklik yapilmadi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B gelistirme / prompt2_once
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+ 112 
+0
+2
+0
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Lutfen bir tam sayi giriniz.
+Toplam sayfa sayisi (1-10000): Sayfa sayisi 1-10000 arasinda olmalidir.
+Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-2): Kitap basariyla eklendi: Deneme
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 0/2 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B gelistirme / prompt2_sonra
+GIRDI:
+1
+Deneme
+Yazar
+Roman
+ 112 
+0
+2
+0
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Deneme
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Deneme
+Yazar: Yazar
+Tur: Roman
+Okunan: 0/112 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Toplam kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B gelistirme / prompt3_once
+GIRDI:
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+3
+prens
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: Aradiginiz kitap bulunamadi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B gelistirme / prompt3_sonra
+GIRDI:
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+3
+prens
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP ARA ---
+Aranacak kitap adi: --------------------------------------------
+Kayit No: 1
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 11_silme
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+6
+2
+E
+2
+1
+Yeni Kitap
+Yazar
+Roman
+100
+10
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP SIL ---
+1 - Dune
+2 - Kucuk Prens
+3 - 1984
+Silinecek kayit numarasi: Silmek istiyor musunuz? (E/H): Kitap silindi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Kayit No: 2
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Toplam kitap: 2
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Yeni Kitap
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Kayit No: 2
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Kayit No: 3
+Kitap: Yeni Kitap
+Yazar: Yazar
+Tur: Roman
+Okunan: 10/100 sayfa
+Durum: Okunuyor
+Ilerleme: %10
+--------------------------------------------
+Toplam kitap: 3
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 12_durum
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+7
+1
+7
+2
+7
+3
+7
+9
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+1 - Okunacak
+2 - Okunuyor
+3 - Okundu
+Durum seciniz: --------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+Bulunan kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+1 - Okunacak
+2 - Okunuyor
+3 - Okundu
+Durum seciniz: --------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+Bulunan kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+1 - Okunacak
+2 - Okunuyor
+3 - Okundu
+Durum seciniz: --------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+Bulunan kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+1 - Okunacak
+2 - Okunuyor
+3 - Okundu
+Durum seciniz: Gecersiz durum secimi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 13_yazar_tur
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+8
+1
+herB
+8
+2
+roMAN
+8
+2
+siir
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: Aranacak kelime: --------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+Bulunan kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: Aranacak kelime: --------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+Bulunan kitap: 2
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: Aranacak kelime: Bulunan kitap: 0
+Aradiginiz kitap bulunamadi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 14_iptal_kalan
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+6
+4
+6
+1
+H
+5
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP SIL ---
+1 - Dune
+2 - Kucuk Prens
+3 - 1984
+Silinecek kayit numarasi: Bu numaraya ait kitap yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP SIL ---
+1 - Dune
+2 - Kucuk Prens
+3 - 1984
+Silinecek kayit numarasi: Silmek istiyor musunuz? (E/H): Silme iptal edildi.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA ISTATISTIKLERI ---
+Toplam kitap: 3
+Okunacak: 1
+Okunuyor: 1
+Okundu: 1
+Toplam sayfa: 840
+Okunan sayfa: 370
+Kalan sayfa: 470
+Genel okuma ilerlemesi: %44
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 15_bos_ek_islemler
+GIRDI:
+6
+7
+8
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP SIL ---
+Silinecek kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+Filtrelenecek kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+Aranacak kitap kaydi yok.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 16_dolu_sil_ekle
+GIRDI:
+1
+Kitap 1
+Yazar
+Roman
+100
+0
+1
+Kitap 2
+Yazar
+Roman
+100
+0
+1
+Kitap 3
+Yazar
+Roman
+100
+0
+1
+Kitap 4
+Yazar
+Roman
+100
+0
+1
+Kitap 5
+Yazar
+Roman
+100
+0
+1
+Kitap 6
+Yazar
+Roman
+100
+0
+1
+Kitap 7
+Yazar
+Roman
+100
+0
+1
+Kitap 8
+Yazar
+Roman
+100
+0
+1
+Kitap 9
+Yazar
+Roman
+100
+0
+1
+Kitap 10
+Yazar
+Roman
+100
+0
+1
+Kitap 11
+Yazar
+Roman
+100
+0
+1
+Kitap 12
+Yazar
+Roman
+100
+0
+1
+Kitap 13
+Yazar
+Roman
+100
+0
+1
+Kitap 14
+Yazar
+Roman
+100
+0
+1
+Kitap 15
+Yazar
+Roman
+100
+0
+1
+Kitap 16
+Yazar
+Roman
+100
+0
+1
+Kitap 17
+Yazar
+Roman
+100
+0
+1
+Kitap 18
+Yazar
+Roman
+100
+0
+1
+Kitap 19
+Yazar
+Roman
+100
+0
+1
+Kitap 20
+Yazar
+Roman
+100
+0
+1
+Kitap 21
+Yazar
+Roman
+100
+0
+1
+Kitap 22
+Yazar
+Roman
+100
+0
+1
+Kitap 23
+Yazar
+Roman
+100
+0
+1
+Kitap 24
+Yazar
+Roman
+100
+0
+1
+Kitap 25
+Yazar
+Roman
+100
+0
+1
+Kitap 26
+Yazar
+Roman
+100
+0
+1
+Kitap 27
+Yazar
+Roman
+100
+0
+1
+Kitap 28
+Yazar
+Roman
+100
+0
+1
+Kitap 29
+Yazar
+Roman
+100
+0
+1
+Kitap 30
+Yazar
+Roman
+100
+0
+1
+Kitap 31
+Yazar
+Roman
+100
+0
+1
+Kitap 32
+Yazar
+Roman
+100
+0
+1
+Kitap 33
+Yazar
+Roman
+100
+0
+1
+Kitap 34
+Yazar
+Roman
+100
+0
+1
+Kitap 35
+Yazar
+Roman
+100
+0
+1
+Kitap 36
+Yazar
+Roman
+100
+0
+1
+Kitap 37
+Yazar
+Roman
+100
+0
+1
+Kitap 38
+Yazar
+Roman
+100
+0
+1
+Kitap 39
+Yazar
+Roman
+100
+0
+1
+Kitap 40
+Yazar
+Roman
+100
+0
+1
+Kitap 41
+Yazar
+Roman
+100
+0
+1
+Kitap 42
+Yazar
+Roman
+100
+0
+1
+Kitap 43
+Yazar
+Roman
+100
+0
+1
+Kitap 44
+Yazar
+Roman
+100
+0
+1
+Kitap 45
+Yazar
+Roman
+100
+0
+1
+Kitap 46
+Yazar
+Roman
+100
+0
+1
+Kitap 47
+Yazar
+Roman
+100
+0
+1
+Kitap 48
+Yazar
+Roman
+100
+0
+1
+Kitap 49
+Yazar
+Roman
+100
+0
+1
+Kitap 50
+Yazar
+Roman
+100
+0
+6
+25
+E
+1
+Yeni
+Yazar
+Roman
+100
+0
+1
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 2
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 3
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 4
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 4/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 5
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 5/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 6
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 6/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 7
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 7/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 8
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 8/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 9
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 9/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 10
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 10/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 11
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 11/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 12
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 12/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 13
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 13/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 14
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 14/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 15
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 15/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 16
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 16/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 17
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 17/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 18
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 18/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 19
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 19/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 20
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 20/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 21
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 21/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 22
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 22/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 23
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 23/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 24
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 24/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 25
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 25/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 26
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 26/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 27
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 27/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 28
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 28/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 29
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 29/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 30
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 30/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 31
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 31/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 32
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 32/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 33
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 33/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 34
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 34/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 35
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 35/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 36
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 36/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 37
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 37/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 38
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 38/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 39
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 39/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 40
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 40/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 41
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 41/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 42
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 42/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 43
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 43/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 44
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 44/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 45
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 45/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 46
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 46/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 47
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 47/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 48
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 48/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 49
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 49/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Kitap 50
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: 
+--- KITAP SIL ---
+1 - Kitap 1
+2 - Kitap 2
+3 - Kitap 3
+4 - Kitap 4
+5 - Kitap 5
+6 - Kitap 6
+7 - Kitap 7
+8 - Kitap 8
+9 - Kitap 9
+10 - Kitap 10
+11 - Kitap 11
+12 - Kitap 12
+13 - Kitap 13
+14 - Kitap 14
+15 - Kitap 15
+16 - Kitap 16
+17 - Kitap 17
+18 - Kitap 18
+19 - Kitap 19
+20 - Kitap 20
+21 - Kitap 21
+22 - Kitap 22
+23 - Kitap 23
+24 - Kitap 24
+25 - Kitap 25
+26 - Kitap 26
+27 - Kitap 27
+28 - Kitap 28
+29 - Kitap 29
+30 - Kitap 30
+31 - Kitap 31
+32 - Kitap 32
+33 - Kitap 33
+34 - Kitap 34
+35 - Kitap 35
+36 - Kitap 36
+37 - Kitap 37
+38 - Kitap 38
+39 - Kitap 39
+40 - Kitap 40
+41 - Kitap 41
+42 - Kitap 42
+43 - Kitap 43
+44 - Kitap 44
+45 - Kitap 45
+46 - Kitap 46
+47 - Kitap 47
+48 - Kitap 48
+49 - Kitap 49
+50 - Kitap 50
+Silinecek kayit numarasi: Silmek istiyor musunuz? (E/H): Kitap silindi: Kitap 25
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 49/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-100): Kitap basariyla eklendi: Yeni
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kapasite dolu! Yeni kitap eklenemez.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 50/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+B yeni / 17_siralama
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+8
+3
+8
+4
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: --- A-Z SIRALI LISTE ---
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+Kalan sayfa: 0
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+Kalan sayfa: 400
+--------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+Kalan sayfa: 70
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: --- KALAN SAYFAYA GORE LISTE ---
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+Kalan sayfa: 0
+--------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+Kalan sayfa: 70
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+Kalan sayfa: 400
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Toplam kitap: 3
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+prompt4 / once
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+7
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Gecersiz secim! Lutfen menudeki numaralardan birini giriniz.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- KITAP LISTESI ---
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+--------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+--------------------------------------------
+Toplam kitap: 3
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+prompt4 / sonra
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+7
+2
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- OKUMA DURUMU FILTRESI ---
+1 - Okunacak
+2 - Okunuyor
+3 - Okundu
+Durum seciniz: --------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+Bulunan kitap: 1
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+prompt5 / once
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+8
+3
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- YAZAR VEYA TURE GORE ARA ---
+1 - Yazar
+2 - Tur
+Arama alani seciniz: Gecersiz arama alani.
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Yazar veya Ture Gore Ara
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
+
+
+========================================================================
+prompt5 / sonra
+GIRDI:
+1
+Dune
+Frank Herbert
+Bilim Kurgu
+400
+0
+1
+Kucuk Prens
+Antoine
+Roman
+112
+42
+1
+1984
+George Orwell
+Roman
+328
+328
+8
+3
+0
+
+CIKTI:
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 0/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-400): Kitap basariyla eklendi: Dune
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 1/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-112): Kitap basariyla eklendi: Kucuk Prens
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 2/50
+Seciminiz: 
+--- KITAP EKLE ---
+Kitap adi: Yazar: Tur: Toplam sayfa sayisi (1-10000): Okunan sayfa sayisi (0-328): Kitap basariyla eklendi: 1984
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: 
+--- AYRINTILI ARAMA VE SIRALAMA ---
+1 - Yazar
+2 - Tur
+3 - Kitap adina gore A-Z
+4 - Kalan sayfaya gore artan
+Arama veya siralama seciniz: --- A-Z SIRALI LISTE ---
+--------------------------------------------
+Kayit No: 3
+Kitap: 1984
+Yazar: George Orwell
+Tur: Roman
+Okunan: 328/328 sayfa
+Durum: Okundu
+Ilerleme: %100
+Kalan sayfa: 0
+--------------------------------------------
+Kayit No: 1
+Kitap: Dune
+Yazar: Frank Herbert
+Tur: Bilim Kurgu
+Okunan: 0/400 sayfa
+Durum: Okunacak
+Ilerleme: %0
+Kalan sayfa: 400
+--------------------------------------------
+Kayit No: 2
+Kitap: Kucuk Prens
+Yazar: Antoine
+Tur: Roman
+Okunan: 42/112 sayfa
+Durum: Okunuyor
+Ilerleme: %37
+Kalan sayfa: 70
+
+============================================
+        KITAP OKUMA TAKIP PROGRAMI - B
+============================================
+1 - Kitap Ekle
+2 - Kitaplari Listele
+3 - Kitap Adina Gore Ara
+4 - Okunan Sayfa Guncelle
+5 - Okuma Istatistikleri
+6 - Kitap Sil
+7 - Okuma Durumuna Gore Listele
+8 - Ayrintili Arama ve Siralama
+0 - Cikis
+--------------------------------------------
+Kayit sayisi: 3/50
+Seciminiz: Kitap takip programi kapatildi. Iyi okumalar!
